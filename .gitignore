@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — large binaries not committed to git
+data/raw/
+data/processed/
+data/splits/
+
+# Model checkpoints — use MLflow / HuggingFace Hub instead
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+# MLflow run artifacts
+mlruns/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key

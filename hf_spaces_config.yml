@@ -1,0 +1,15 @@
+# Rename this file to README.md (or prepend it to your README.md)
+# when pushing to a HuggingFace Space.
+#
+# HuggingFace Spaces front-matter — tells the Space runtime how to launch the app.
+---
+title: SonicSense
+emoji: 🎙️
+colorFrom: indigo
+colorTo: purple
+sdk: gradio
+sdk_version: "4.20.0"
+app_file: app.py
+pinned: false
+license: mit
+---
